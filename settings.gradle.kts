@@ -1,0 +1,1 @@
+rootProject.name = "DummyDataGenerator-yongwookim-25001701"
